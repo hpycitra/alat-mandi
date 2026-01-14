@@ -1,0 +1,22 @@
+{
+  "name": "tugas",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Repository ini dibuat untuk memenuhi **Tugas Praktikum Node.js & Express.js**. Project ini adalah REST API sederhana yang menerapkan operasi **CRUD** (Create, Read, Update, Delete) untuk data Kategori dan Produk.",
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mysql2": "^3.16.0"
+  },
+  "devDependencies": {}
+}
